@@ -1,0 +1,307 @@
+{
+  "tasks": [
+    {
+      "id": "TSK-0AC824DA",
+      "title": "content writer",
+      "description": "content writer for tiktok and youtube",
+      "requiredExpertise": "operations",
+      "priority": "MEDIUM",
+      "status": "ASSIGNED",
+      "assigneeId": "contrib-priya",
+      "routingAttemptId": null,
+      "routingStartedAt": null,
+      "createdAt": "2026-12-29T21:06:48.422Z",
+      "updatedAt": "2026-12-29T21:06:57.840Z",
+      "history": [
+        {
+          "id": "3ef22df6-dc32-4eec-b2a9-0daf1ef3603d",
+          "timestamp": "2026-12-29T21:06:48.422Z",
+          "actor": "OPERATOR",
+          "action": "TASK_CREATED",
+          "details": "Task created in the operator console."
+        },
+        {
+          "id": "da8d98b3-527b-48e6-8a89-4f2e54f66dde",
+          "timestamp": "2026-12-29T21:06:48.422Z",
+          "actor": "SYSTEM",
+          "action": "ROUTING_STARTED",
+          "details": "Routing attempt 9564380e-5dec-489f-a386-1357bf97eb6c started in NORMAL mode."
+        },
+        {
+          "id": "e8f010f0-f70a-4923-a3ea-70bb9097edba",
+          "timestamp": "2026-12-29T21:06:57.841Z",
+          "actor": "OPERATOR",
+          "action": "MANUAL_ASSIGNMENT_WITH_WARNINGS",
+          "details": "Operator assigned the task to Priya Nair.",
+          "warnings": [
+            "Priya Nair does not have the required operations expertise.",
+            "Routing attempt 9564380e-5dec-489f-a386-1357bf97eb6c was overridden."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TSK-4C826F31",
+      "title": "transcription of amharic audio",
+      "description": "10$ per aduio and it must be do on the quit place and with pure amharic language",
+      "requiredExpertise": "data-analysis",
+      "priority": "MEDIUM",
+      "status": "NO_MATCH",
+      "assigneeId": null,
+      "routingAttemptId": null,
+      "routingStartedAt": null,
+      "createdAt": "2026-12-29T20:26:04.828Z",
+      "updatedAt": "2026-12-29T20:26:08.086Z",
+      "history": [
+        {
+          "id": "75c5292a-a099-4c8d-bc78-399270b03af9",
+          "timestamp": "2026-12-29T20:26:04.829Z",
+          "actor": "OPERATOR",
+          "action": "TASK_CREATED",
+          "details": "Task created in the operator console."
+        },
+        {
+          "id": "b7829273-c1c4-49dd-a969-f25b2404a86d",
+          "timestamp": "2026-12-29T20:26:04.829Z",
+          "actor": "SYSTEM",
+          "action": "ROUTING_STARTED",
+          "details": "Routing attempt e5b0808d-d65b-4112-9b09-49e165f47cd2 started in INSTANT mode."
+        },
+        {
+          "id": "8b9b7b91-adc1-4b11-b7c7-88c7db242ec3",
+          "timestamp": "2026-12-29T20:26:08.086Z",
+          "actor": "SYSTEM",
+          "action": "NO_MATCH_FOUND",
+          "details": "No contributor with the required expertise was available when routing completed."
+        }
+      ]
+    },
+    {
+      "id": "TSK-1042",
+      "title": "Reconcile Q3 settlement discrepancies",
+      "description": "Review the payment processor variance report, isolate the three unmatched settlement batches, and prepare a reconciliation summary for finance leadership.",
+      "requiredExpertise": "finance",
+      "priority": "HIGH",
+      "status": "ACTIVE",
+      "assigneeId": "contrib-maya",
+      "routingAttemptId": null,
+      "routingStartedAt": null,
+      "createdAt": "2026-12-29T19:29:27.405Z",
+      "updatedAt": "2026-12-29T19:45:27.853Z",
+      "history": [
+        {
+          "id": "ed4562d2-e975-4f41-a331-b90aa7927434",
+          "timestamp": "2026-12-29T19:29:28.205Z",
+          "actor": "OPERATOR",
+          "action": "TASK_CREATED",
+          "details": "Task created from the weekly settlement review."
+        },
+        {
+          "id": "a8791da9-2348-4893-9fb0-d11d06327879",
+          "timestamp": "2026-12-29T19:30:28.206Z",
+          "actor": "SYSTEM",
+          "action": "ROUTING_STARTED",
+          "details": "Automatic finance routing started in NORMAL mode."
+        },
+        {
+          "id": "d3d41bbe-79c3-4fee-9048-5dd30649a15d",
+          "timestamp": "2026-12-29T19:31:28.206Z",
+          "actor": "SYSTEM",
+          "action": "CONTRIBUTOR_ASSIGNED",
+          "details": "Matched Maya Chen based on finance expertise and availability."
+        },
+        {
+          "id": "3a1b794f-63b5-4db8-b37b-6dd3f8825761",
+          "timestamp": "2026-12-29T19:45:28.206Z",
+          "actor": "CONTRIBUTOR",
+          "action": "ASSIGNMENT_ACCEPTED",
+          "details": "Maya Chen accepted the assignment and began work."
+        }
+      ]
+    },
+    {
+      "id": "TSK-1041",
+      "title": "Validate discharge follow-up workflow",
+      "description": "Check the revised discharge checklist against the current care-transition policy and flag any follow-up steps missing an owner.",
+      "requiredExpertise": "healthcare",
+      "priority": "MEDIUM",
+      "status": "ACTIVE",
+      "assigneeId": "contrib-omar",
+      "routingAttemptId": null,
+      "routingStartedAt": null,
+      "createdAt": "2026-12-29T19:01:28.206Z",
+      "updatedAt": "2026-12-29T21:04:21.864Z",
+      "history": [
+        {
+          "id": "492f7df8-49b9-4df3-81cf-fe31c1fe21d0",
+          "timestamp": "2026-12-29T19:01:28.206Z",
+          "actor": "OPERATOR",
+          "action": "TASK_CREATED",
+          "details": "Added after the care-transition policy update."
+        },
+        {
+          "id": "31d64ba2-99c7-45e7-b36b-5119ad63a6d9",
+          "timestamp": "2026-12-29T19:03:28.206Z",
+          "actor": "SYSTEM",
+          "action": "ROUTING_STARTED",
+          "details": "Automatic healthcare routing started in INSTANT mode."
+        },
+        {
+          "id": "75aed95e-82aa-4c16-8317-c4c3e5e0670f",
+          "timestamp": "2026-12-29T19:05:28.206Z",
+          "actor": "SYSTEM",
+          "action": "CONTRIBUTOR_ASSIGNED",
+          "details": "Matched Omar Hassan based on healthcare expertise and availability."
+        },
+        {
+          "id": "6478d260-a4e8-4b79-99cc-b8342e12ba84",
+          "timestamp": "2026-12-29T19:18:28.206Z",
+          "actor": "CONTRIBUTOR",
+          "action": "ASSIGNMENT_DECLINED",
+          "details": "Omar Hassan declined due to a competing clinical review. Re-route or manually assign."
+        },
+        {
+          "id": "a89218fc-73dd-445d-9011-89703dc3181c",
+          "timestamp": "2026-12-29T20:50:28.414Z",
+          "actor": "SYSTEM",
+          "action": "ROUTING_STARTED",
+          "details": "Routing attempt 66811b01-b664-4e62-8e4e-5e6f9d14d64d started in NORMAL mode."
+        },
+        {
+          "id": "b4b52b8e-8535-45bc-abdb-c5541da9484e",
+          "timestamp": "2026-12-29T21:04:16.740Z",
+          "actor": "OPERATOR",
+          "action": "MANUAL_ASSIGNMENT_WITH_WARNINGS",
+          "details": "Operator assigned the task to Omar Hassan.",
+          "warnings": [
+            "Routing attempt 66811b01-b664-4e62-8e4e-5e6f9d14d64d was overridden."
+          ]
+        },
+        {
+          "id": "75bfeeef-ba17-47a4-b9a0-601e7219f0eb",
+          "timestamp": "2026-12-29T21:04:21.864Z",
+          "actor": "CONTRIBUTOR",
+          "action": "ASSIGNMENT_ACCEPTED",
+          "details": "Omar Hassan accepted the assignment."
+        }
+      ]
+    },
+    {
+      "id": "TSK-1039",
+      "title": "Refresh warehouse SLA exception report",
+      "description": "Compile late-pick and delayed-dispatch exceptions from the last 24 hours and identify the two highest-impact warehouse lanes.",
+      "requiredExpertise": "operations",
+      "priority": "LOW",
+      "status": "NO_MATCH",
+      "assigneeId": null,
+      "routingAttemptId": null,
+      "routingStartedAt": null,
+      "createdAt": "2026-12-29T18:12:28.206Z",
+      "updatedAt": "2026-12-29T18:36:28.206Z",
+      "history": [
+        {
+          "id": "8566e18f-7d33-4fb9-a126-8d3a13842d85",
+          "timestamp": "2026-12-29T18:12:28.206Z",
+          "actor": "OPERATOR",
+          "action": "TASK_CREATED",
+          "details": "Routine operations reporting request."
+        },
+        {
+          "id": "ed14e3c9-e348-4923-b844-8d1c5d20d4b9",
+          "timestamp": "2026-12-29T18:17:28.238Z",
+          "actor": "SYSTEM",
+          "action": "ROUTING_STARTED",
+          "details": "Automatic routing started in NORMAL mode."
+        },
+        {
+          "id": "49542982-794c-44b5-9988-f609097c5792",
+          "timestamp": "2026-12-29T18:36:28.238Z",
+          "actor": "SYSTEM",
+          "action": "NO_MATCH_FOUND",
+          "details": "No eligible operations contributor was available when the routing window closed."
+        }
+      ]
+    },
+    {
+      "id": "TSK-1038",
+      "title": "Review cohort retention outliers",
+      "description": "Compare month-over-month retention across the latest onboarding cohorts and annotate any segments with a material drop-off.",
+      "requiredExpertise": "data-analysis",
+      "priority": "HIGH",
+      "status": "ACTIVE",
+      "assigneeId": "contrib-leo",
+      "routingAttemptId": null,
+      "routingStartedAt": null,
+      "createdAt": "2026-12-29T20:04:28.238Z",
+      "updatedAt": "2026-12-29T20:16:08.297Z",
+      "history": [
+        {
+          "id": "6ec270e8-1045-45a8-9776-096c660512a8",
+          "timestamp": "2026-12-29T20:04:28.238Z",
+          "actor": "OPERATOR",
+          "action": "TASK_CREATED",
+          "details": "Draft saved from the growth operations intake."
+        },
+        {
+          "id": "f8eae595-a911-4af6-ba7d-80604d2a564c",
+          "timestamp": "2026-12-29T20:15:15.512Z",
+          "actor": "SYSTEM",
+          "action": "ROUTING_STARTED",
+          "details": "Routing attempt 82f70f73-4303-4956-a9a1-0c5335ab69fe started in INSTANT mode."
+        },
+        {
+          "id": "d06ec41c-2596-47d5-ae98-231666b73eb1",
+          "timestamp": "2026-12-29T20:15:18.423Z",
+          "actor": "SYSTEM",
+          "action": "CONTRIBUTOR_ASSIGNED",
+          "details": "Matched Leo Martinez based on data-analysis expertise and current availability."
+        },
+        {
+          "id": "10923af3-e2bc-4b27-86a4-de1d97b10708",
+          "timestamp": "2026-12-29T20:16:08.297Z",
+          "actor": "CONTRIBUTOR",
+          "action": "ASSIGNMENT_ACCEPTED",
+          "details": "Leo Martinez accepted the assignment."
+        }
+      ]
+    }
+  ],
+  "contributors": [
+    {
+      "id": "contrib-maya",
+      "name": "Maya Chen",
+      "expertise": [
+        "finance",
+        "data-analysis"
+      ],
+      "activeTaskId": "TSK-1042"
+    },
+    {
+      "id": "contrib-omar",
+      "name": "Omar Hassan",
+      "expertise": [
+        "healthcare",
+        "operations"
+      ],
+      "activeTaskId": "TSK-1041"
+    },
+    {
+      "id": "contrib-priya",
+      "name": "Priya Nair",
+      "expertise": [
+        "finance",
+        "healthcare"
+      ],
+      "activeTaskId": "TSK-0AC824DA"
+    },
+    {
+      "id": "contrib-leo",
+      "name": "Leo Martinez",
+      "expertise": [
+        "data-analysis",
+        "operations"
+      ],
+      "activeTaskId": "TSK-1038"
+    }
+  ]
+}
